@@ -33,7 +33,6 @@
 .farm-tour-stops{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 20px}
 .farm-stop{border:1px solid var(--line);background:transparent;padding:8px 10px;color:var(--cocoa);font:700 11px 'Noto Sans TC',sans-serif;cursor:pointer;transition:.2s}
 .farm-stop:hover,.farm-stop.is-active{background:var(--ink);border-color:var(--ink);color:#fff4e4}
-.farm-photo-credit,.farm-tour-info .farm-photo-note{font-size:10px!important;line-height:1.7;color:#80695b!important;margin:0 0 7px}
+.farm-photo-credit{font-size:10px!important;line-height:1.7;color:#80695b!important;margin:0 0 7px}
 .farm-photo-credit a{color:var(--cocoa);text-underline-offset:2px}
-.farm-tour-info .farm-photo-note{border-top:1px solid var(--line);padding-top:10px;margin-top:6px}
 @media(max-width:760px){.farm-tour{padding-left:25px;padding-right:25px}.farm-tour-heading{grid-template-columns:1fr;gap:18px;margin:24px 0 28px}.farm-tour-card{grid-template-columns:1fr}.farm-viewer,.farm-viewer-image{min-height:300px}.farm-tour-info{padding:28px 24px}.farm-tour-info h3{font-size:25px}}
