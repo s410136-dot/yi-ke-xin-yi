@@ -15,7 +15,7 @@
   <header class="site-header">
     <a class="brand" href="#top" aria-label="回到首頁"><span class="brand-mark">1g</span><span>一克心意<small>ONE GRAM OF LOVE</small></span></a>
     <button class="menu-toggle" aria-label="開啟選單">☰</button>
-    <nav class="nav-links" aria-label="主要導覽"><a href="#story">品牌故事</a><a href="#collection">可可選物</a><a href="#process">手作日常</a><a class="nav-cta" href="#collection">送出心意　→</a></nav>
+    <nav class="nav-links" aria-label="主要導覽"><a href="#story">品牌故事</a><a href="#farm-tour">農場導覽</a><a href="#collection">可可選物</a><a href="#process">手作日常</a><a class="nav-cta" href="#collection">送出心意　→</a></nav>
   </header>
 
   <main id="top">
@@ -46,8 +46,33 @@
 
     <section class="traits section" id="traits"><div class="section-label">02　ABOUT COCOA</div><div class="traits-head"><div><h2>先認識可可，<br /><em>再把它變成心意。</em></h2></div><p>這裡只介紹可可本身與製作流程，不延伸未確認的產地、營養功效或認證資訊。</p></div><div class="trait-grid"><article><span>01</span><h3>可可果</h3><p>果實有明顯紋理與飽滿外形，成熟時會呈現不同色彩，是可可故事的第一個畫面。</p></article><article><span>02</span><h3>可可豆</h3><p>果實中的種子經過後續處理，才會成為熟悉的可可原料；每個步驟都會影響最後的風味表現。</p></article><article><span>03</span><h3>手作調溫</h3><p>調溫是巧克力製作的一環，讓成品擁有穩定的口感與漂亮的光澤。</p></article></div></section>
 
+    <section class="farm-tour section" id="farm-tour" aria-labelledby="farm-tour-title">
+      <div class="section-label">03　A VISIT TO THE COCOA FARM</div>
+      <div class="farm-tour-heading"><div><h2 id="farm-tour-title">走進農場，<br /><em>看看可可怎麼長大。</em></h2></div><p>切換照片，沿著可可樹、育苗與果實的影像，來一趟線上農場小旅行。</p></div>
+      <div class="farm-tour-card">
+        <div class="farm-viewer" data-farm-viewer>
+          <img class="farm-viewer-image" data-farm-image src="作業成果/圖片/20261210_可可農場全景展示.jpg" alt="越南芹苴可可農場，可可果莢長在樹幹上" loading="lazy" />
+          <span class="farm-viewer-badge">PHOTO TOUR　·　<small data-farm-count>01 / 03</small></span>
+          <button class="farm-arrow farm-arrow-prev" type="button" data-farm-prev aria-label="上一張農場照片">←</button>
+          <button class="farm-arrow farm-arrow-next" type="button" data-farm-next aria-label="下一張農場照片">→</button>
+        </div>
+        <div class="farm-tour-info">
+          <p class="farm-tour-kicker" data-farm-kicker>停留 01　·　果莢與樹幹</p>
+          <h3 data-farm-title>可可果，長在樹幹上</h3>
+          <p data-farm-description>這張照片呈現可可果莢依附在樹幹上的樣子，也能看見周圍農園的綠意。</p>
+          <div class="farm-tour-stops" role="group" aria-label="選擇農場照片">
+            <button class="farm-stop is-active" type="button" data-farm-stop="0" aria-pressed="true">01　果莢</button>
+            <button class="farm-stop" type="button" data-farm-stop="1" aria-pressed="false">02　育苗</button>
+            <button class="farm-stop" type="button" data-farm-stop="2" aria-pressed="false">03　果實</button>
+          </div>
+          <p class="farm-photo-credit">照片：<a data-farm-source href="https://commons.wikimedia.org/wiki/File:Cacao_farm,_Can_Tho_(45199902095).jpg" target="_blank" rel="noopener noreferrer">Isabell Schulz／Wikimedia Commons</a>，<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>（縮圖）。</p>
+          <p class="farm-photo-note">這是可切換照片的線上導覽，素材不是 360° 球面全景照片。</p>
+        </div>
+      </div>
+    </section>
+
     <section class="collection section" id="collection">
-      <div class="collection-head"><div><div class="section-label">03　THE COLLECTION</div><h2>今天，想把哪句話送出去？</h2><p class="section-note">以下為品牌概念展示款；實際成分、規格與價格應以正式產品標示為準。</p></div><a class="text-link" href="#quiz">先做心意小測驗　→</a></div>
+      <div class="collection-head"><div><div class="section-label">04　THE COLLECTION</div><h2>今天，想把哪句話送出去？</h2><p class="section-note">以下為品牌概念展示款；實際成分、規格與價格應以正式產品標示為準。</p></div><a class="text-link" href="#quiz">先做心意小測驗　→</a></div>
       <div class="product-grid">
         <article class="product-card"><div class="product-visual visual-brown"><span class="product-tag">CONCEPT 01</span><div class="mini-box">謝謝你<small>手工巧克力</small></div></div><div class="product-info"><h3>謝謝你｜手工巧克力</h3><p>把感謝，包進一份可可禮物</p><button class="add-button" data-name="謝謝你｜手工巧克力">查看這句心意 →</button></div></article>
         <article class="product-card"><div class="product-visual visual-cream"><span class="product-tag">CONCEPT 02</span><div class="mini-box">辛苦了<small>可可點心</small></div></div><div class="product-info"><h3>辛苦了｜可可點心</h3><p>給忙了一整天的那個人</p><button class="add-button" data-name="辛苦了｜可可點心">查看這句心意 →</button></div></article>
