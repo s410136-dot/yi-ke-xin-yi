@@ -48,11 +48,12 @@
 
     <section class="farm-tour section" id="farm-tour" aria-labelledby="farm-tour-title">
       <div class="section-label">03　A VISIT TO THE COCOA FARM</div>
-      <div class="farm-tour-heading"><div><h2 id="farm-tour-title">走進農場，<br /><em>看看可可怎麼長大。</em></h2></div><p>切換照片，沿著可可樹、育苗與果實的影像，來一趟線上農場小旅行。</p></div>
+      <div class="farm-tour-heading"><div><h2 id="farm-tour-title">走進農場，<br /><em>看看可可怎麼長大。</em></h2></div><p>按住畫面左右拖曳，轉動照片場景；也可以使用箭頭或下方站點切換，來一趟農場小旅行。</p></div>
       <div class="farm-tour-card">
-        <div class="farm-viewer" data-farm-viewer>
+        <div class="farm-viewer" data-farm-viewer role="region" aria-label="可拖曳旋轉的農場照片導覽，聚焦後可用左右方向鍵切換" tabindex="0">
           <img class="farm-viewer-image" data-farm-image src="作業成果/圖片/20261210_可可農場全景展示.jpg" alt="越南芹苴可可農場，可可果莢長在樹幹上" loading="lazy" />
-          <span class="farm-viewer-badge">PHOTO TOUR　·　<small data-farm-count>01 / 03</small></span>
+          <span class="farm-viewer-badge">DRAG TO EXPLORE　·　<small data-farm-count>01 / 04</small></span>
+          <span class="farm-drag-hint" aria-hidden="true">↔ 按住並拖曳探索</span>
           <button class="farm-arrow farm-arrow-prev" type="button" data-farm-prev aria-label="上一張農場照片">←</button>
           <button class="farm-arrow farm-arrow-next" type="button" data-farm-next aria-label="下一張農場照片">→</button>
         </div>
@@ -64,6 +65,7 @@
             <button class="farm-stop is-active" type="button" data-farm-stop="0" aria-pressed="true">01　果莢</button>
             <button class="farm-stop" type="button" data-farm-stop="1" aria-pressed="false">02　育苗</button>
             <button class="farm-stop" type="button" data-farm-stop="2" aria-pressed="false">03　果實</button>
+            <button class="farm-stop" type="button" data-farm-stop="3" aria-pressed="false">04　近看果莢</button>
           </div>
           <p class="farm-photo-credit"><a data-farm-source href="https://commons.wikimedia.org/wiki/File:Cacao_farm,_Can_Tho_(45199902095).jpg" target="_blank" rel="noopener noreferrer">Isabell Schulz</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a></p>
         </div>
